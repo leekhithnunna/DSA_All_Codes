@@ -1,0 +1,23 @@
+# Scala build artifacts
+Scala/.scala-build/
+Scala/.bsp/
+Scala/.metals/
+Scala/.vscode/
+
+# Java compiled files
+*.class
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.code-workspace
